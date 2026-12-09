@@ -36,12 +36,25 @@ implementation`.
 
 ## roles and models
 
-| role | model (2026-11) | effort |
-|---|---|---|
-| director | mat | — |
-| integrator | `claude-opus` (plan, fixed cost) or `gemini-4` (pay-per-token complement) | high |
-| lane | `deepseek-v4.1-flash` on the DeepSeek API | max |
-| critic | distinct family from author (`claude-opus` ↔ `gemini-4` ↔ `deepseek-v4.1-flash`) | high |
+A default, not a law: the roles are portable, the routes are config. `skills/kickoff` and
+`skills/harvest` write the project's own table when it takes ini in; this one is the fallback when a
+project names none. Prefer open, routable models (`foundation.md` §sovereignty). A route is
+`vendor/model`, and its `:effort` suffix is the tier the route is bought at; a provider that wants
+the bare name drops the prefix. A retired route is expected — replace the row, keep the role.
+
+| tier | route (2026-12) | effort | billing | for |
+|---|---|---|---|---|
+| director | mat | — | — | direction, judgement, pushes |
+| base | `deepseek/deepseek-flash` | max | per-token, cheap | lanes, bulk, extraction, drafts |
+| capable | `minimax/minimax-m4` ([openrouter](https://openrouter.ai/minimax/minimax-m4)) | high | per-token | the integrator's work: plans, merges, code |
+| wisdom | `gemini-hidrogen/neon` | high | plan | judgement nothing cheaper can make |
+| critic | the family that did not write it | high | per-token | review, adversarial passes |
+
+The critic is dynamic: whichever family did not write what is judged, never the author's — a
+runtime pairing, so no gate can hold it. Billing is two purses, not one: bulk never runs on a plan,
+a strong per-token route is never spent on bulk, and a row's billing moves only with that row
+(`skills/delegate`). The default pattern is **none** — one session, direct; delegation or a swarm
+only when the task earns it.
 
 ## skills
 
@@ -63,6 +76,8 @@ The skills every copy keeps:
 - Don't add a gate without a witness, or a skill without trimming one when the knowledge is near budget.
 - Don't make ini depend on a harness (Hermes, Claude Code, pi) or become an installable package:
   skills are plain files, and the gates run from the tree.
+- Don't pin a vendor into a skill or a gate: models, routes, effort and billing live in the
+  project's `## roles and models` table alone.
 - Don't commit or push unless mat says so.
 
 ## commands

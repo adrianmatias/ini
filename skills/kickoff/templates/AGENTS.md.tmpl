@@ -28,18 +28,22 @@ round is in; end every round compressed.
 
 ## roles and models
 
-Machine-local: edit the right columns when providers change; skills speak in roles only
-(`skills/delegate`).
+Machine-local config: the roles are portable, the routes are not. Skills speak in roles only
+(`skills/delegate`); edit this table when a provider changes, and keep the roles. A route is
+`vendor/model`, its `:effort` suffix is the tier it is bought at; a provider wanting the bare name
+drops the prefix. Prefer open models (`foundation.md` §sovereignty).
 
-| role | model (2026-11) | effort |
-|---|---|---|
-| director | {{owner}} | — |
-| integrator | `claude-opus` (plan, fixed cost) or `gemini-4` (pay-per-token complement) | high |
-| lane | `deepseek-v4.1-flash` on the DeepSeek API: volume, parallel lanes | max |
-| critic | distinct family from author (`claude-opus` ↔ `gemini-4` ↔ `deepseek-v4.1-flash`) | high |
+| tier | route ({{date}}) | effort | billing | for |
+|---|---|---|---|---|
+| director | {{owner}} | — | — | direction, judgement, pushes |
+| base | `deepseek/deepseek-flash` | max | per-token, cheap | lanes, bulk, extraction, drafts |
+| capable | `minimax/minimax-m4` ([openrouter](https://openrouter.ai/minimax/minimax-m4)) | high | per-token | plans, merges, code |
+| wisdom | `gemini-hidrogen/neon` | high | plan | judgement nothing cheaper can make |
+| critic | the family that did not write it | high | per-token | review, adversarial passes |
 
-The default is one session, direct. Never run parallel lanes on a plan quota, and meter
-pay-per-token strong models (`gemini-4`) for targeted review or synthesis, never bulk.
+The critic is dynamic: whichever family did not write what is judged, never the author's. Billing is
+two purses: bulk never runs on a plan, a strong per-token route is never spent on bulk. The default
+pattern is **none** — one session, direct; delegation or a swarm only when the task earns it.
 
 ## log
 

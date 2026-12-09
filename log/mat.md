@@ -112,3 +112,24 @@ harvest up into ini the knowledge management from the Deutsch lenses
 ## prompt
 
 ok to me, commit-push this
+
+
+
+# 2026-12-09
+
+## prompt
+
+about the model role
+- make it malleable, take this one as default and allow it config on harvest and install, default as fallback
+- recommend open models to mach the sovereign principle
+- separate plans from per-token-billing
+- now, set
+	- deepseek/deepseek-flash:max as base
+	- capable https://openrouter.ai/minimax/minimax-m4
+	- wisdom gemini-hidrogen/neon
+	- critic-adversarial is dynamic, relative to which model is behind proposed output
+	- default pattern is none: not delegation or explicit swarm unless needed.
+
+## prompt
+
+great! commit-push

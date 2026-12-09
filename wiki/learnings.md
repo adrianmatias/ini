@@ -79,9 +79,10 @@ another project goes up to ini (`skills/harvest`). Budget 160 lines (harness gat
   `__main__` guard.
 - **The reviewer is another family, and a finding is a failing case.** A cross-family read of the
   deleted tests found what sampled mutation did not (2026-11-06).
-- **Match model quota and billing to the role.** Parallel lanes on one plan exhausted its rate
-  limit in three minutes twice (2026-11-11); keep bulk on cheap APIs and meter pay-per-token
-  strong models for targeted review or synthesis (2026-11-19).
+- **Pin the tier, never the model.** A role buys a route at an effort from one of two purses: bulk
+  runs parallel lanes on a cheap per-token API (two plan-quota fan-outs died in three minutes,
+  2026-11-11), targeted synthesis gets the paid route (2026-11-19), and the critic is whichever
+  family did not write it (2026-12-09).
 - **Package lanes compress packages; concepts that span packages need one lane per concept.** Eight
   package lanes took 5 % out; the cross-package concepts went in a second wave (2026-11-12).
 

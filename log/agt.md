@@ -185,3 +185,31 @@ Phase: expand (harvest Deutsch-lens knowledge structures from active projects) t
 Proved: `uv run pytest` 18 passed; `ruff check` (with `E501`) and `ty check` clean on
 `skills/dream/scripts/dream.py`; `uv run python -m ci domain --write` clean; `uv run python -m ci
 gates` 13/13; `--prove` 13/13.
+
+# 2026-12-09
+
+## the model role: a malleable tier table, not a pinned vendor
+
+Phase: compress (a config-shaped rule, replacing vendor names in prose with one table to edit).
+
+- **`AGENTS.md` §roles and models** rewritten as four tiers — base, capable, wisdom, critic — each
+  with a default route, effort, purse and purpose, and framed as the fallback a project replaces:
+  the roles travel, the routes are config. `vendor/model` with an `:effort` suffix; a provider that
+  wants the bare name drops the prefix. Capable moved to `minimax/minimax-m4` (OpenRouter, paid);
+  wisdom runs on a plan; base stays `deepseek/deepseek-flash` at max. A retired route is a row edit.
+- **Critic is dynamic, not pinned**: whichever family did not write the item, chosen per pass — a
+  runtime pairing, so it is stated as a rule and deliberately left with no gate.
+- **Plans against per-token billing** are two purses: bulk never on a plan, a strong per-token route
+  never on bulk, and a row's billing moves only with that row.
+- **Default pattern is none** — one session, direct; delegation or a swarm only when the task earns
+  it — stated in `AGENTS.md` and carried by `skills/delegate`, whose hierarchy now speaks tiers
+  rather than model names and says a dying route is swapped, not argued with.
+- **Carried everywhere it is read**: `foundation.md` §sovereignty (a model is a route, not an
+  identity; open, routable weights; critic against the author; effort and billing as two dials),
+  `skills/harvest` (the table comes down, the project keeps its providers), `skills/kickoff` (same,
+  and the duplicate step 3 fixed), `skills/kickoff/templates/AGENTS.md.tmpl` (the same table for
+  every new copy), `wiki/learnings.md` (quota/billing lesson restated as tier-vs-model, no net
+  lines), and a `don't` in `AGENTS.md` keeping vendor names out of skills and gates.
+
+Measured, not asserted: no skill, gate or test names a vendor or a model after the change; the one
+remaining vendor-shaped fact is the table itself, which is the point.
