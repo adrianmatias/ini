@@ -10,6 +10,7 @@ from ci.cli.main import main
 from ci.core.errors import IniError
 from ci.core.project import Project
 from ci.core.tool import Tool
+from ci.gates.table import GATES
 from ci.tests.conftest import ROOT
 
 CASCADE = "".join(f"    if x == {i}:\n        return {i}\n" for i in range(7))
@@ -23,7 +24,7 @@ def gates(root: Path, *args: str) -> int:
 def test_a_new_project_is_red_only_until_its_objective_is_stated(project, capsys) -> None:
     assert gates(project) == 1
     out = capsys.readouterr().out
-    assert "green: 12/13" in out
+    assert f"green: {len(GATES) - 1}/{len(GATES)}" in out
     assert "not green: harness" in out
     assert out.count(" kickoff ") == 6
     for page in project.glob("*.md"):
@@ -38,7 +39,7 @@ def test_a_new_project_is_red_only_until_its_objective_is_stated(project, capsys
 
 def test_every_gate_rejects_its_witness(kicked_off, capsys) -> None:
     assert gates(kicked_off, "--prove") == 0
-    assert "proofs passed: 13/13" in capsys.readouterr().out
+    assert f"proofs passed: {len(GATES)}/{len(GATES)}" in capsys.readouterr().out
     assert not list(kicked_off.rglob("ini_witness*.py")), "a witness leaked into the real tree"
 
 

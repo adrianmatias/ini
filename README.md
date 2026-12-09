@@ -19,14 +19,14 @@ to one source. ini picks deliberate redundancy and leaves the refresh to an agen
 ## start a project
 
 ```
-git clone --depth 1 https://github.com/adrianmatias/ini my-project
+git clone https://github.com/adrianmatias/ini my-project
 cd my-project && rm -rf .git && git init && uv sync
 ```
 
-Then ask your agent to run the kickoff (`skills/kickoff`). It replaces ini's own anchors, logs
-and suite with the templates, names the package, points `[tool.ini]` at it, and asks you for the
-objective. `uv run python -m ci gates` stays red until the objective states a target someone else
-can check.
+Then point your agent at `AGENTS.md` and ask it for the kickoff (`skills/kickoff`). It replaces
+ini's own anchors, logs and suite with the templates, names the package, points `[tool.ini]` at it,
+and asks you for the objective. `uv run python -m ci gates` stays red until that objective states a
+target someone else can check.
 
 ## bring ini into an ongoing project
 

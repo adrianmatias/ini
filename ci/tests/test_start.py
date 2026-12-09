@@ -57,6 +57,17 @@ def test_a_copy_starts_with_the_skeleton_and_the_knowledge(project) -> None:
     assert not rendered, "a placeholder is left in a path"
 
 
+def test_a_copy_carries_the_log_voices_and_the_prompt_restatement(project) -> None:
+    """The rendered contract says who writes which log, and that a prompt is restated."""
+    agents = " ".join((project / "AGENTS.md").read_text().split())
+    log = agents.partition(" ## log ")[2].split(" ## ")[0]
+    assert "log/director.md" in log and "log/agt.md" in log
+    assert "never mixed" in log and "`now.md` is the only compression" in log
+    assert "**Restate the prompt before working**" in agents
+    round_log = (project / "log/agt.md").read_text()
+    assert round_log.startswith("# 2026-11-18") and "## prompt as taken" in round_log
+
+
 def test_the_ontology_reads_kinds_and_relations_from_the_code(kicked_off, capsys) -> None:
     (kicked_off / "src/demo/core/shapes.py").write_text(MODELS)
     assert main(["gates", "--root", str(kicked_off), "--only", "domain"]) == 1, "stale page"

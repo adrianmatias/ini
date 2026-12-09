@@ -16,6 +16,19 @@ its product is the harness in `ci/`.
 Steering: `objective > foundation > domain > code-standard > gates and behaviour tests >
 implementation`.
 
+## the round
+
+A round runs from a prompt to a green tree, and the logs are how a later session replays it. Two
+voices, never mixed: `log/mat.md` is the director's — the prompt in his words, appended before the
+round starts — and `log/agt.md` is the agent's — what changed, what was measured, what was
+declined, one entry per round. `now.md` is the only compression of both; the anchors steer, the
+logs and `now.md` record.
+
+**Verify the prompt before working.** Restate, in a few lines, the task as taken: what is in scope,
+what is out, the constraints that bind it. Check it against the log, then build. A mis-read prompt
+is the expensive failure — the whole round is built on it — and a restatement that costs three
+lines catches it before the first edit. Ask when the restatement and the prompt disagree.
+
 ## what is special here
 
 - **Three audiences.** `foundation.md`, `code-standard.md`, `wiki/learnings.md` and `skills/` are

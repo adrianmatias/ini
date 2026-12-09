@@ -95,6 +95,9 @@ another project goes up to ini (`skills/harvest`). Budget 160 lines (harness gat
   run with the import path reset for this reason.
 - **Ignore editor state wholesale.** A sweeping `git add` in a restructure commit carried an editor's
   hotkeys file into the repository (2026-11-10); `.obsidian/`, `.idea/` belong in `.gitignore`.
+- **Name scratch by `.tmp/`, never by a date.** A snapshot copied beside a green suite looked like a
+  new module to every gate and cost a reverted round (2026-12-09); a name stamped at the same second
+  carried an editor's state into a commit (2026-11-10).
 - **Rehearse the service the way the target host runs it.** `sudo` vs `systemd`, stop timeouts,
   browser waits and swap limits hide regressions that only real service-context rehearsal catches
   (2026-11-19).

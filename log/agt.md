@@ -213,3 +213,81 @@ Phase: compress (a config-shaped rule, replacing vendor names in prose with one 
 
 Measured, not asserted: no skill, gate or test names a vendor or a model after the change; the one
 remaining vendor-shaped fact is the table itself, which is the point.
+
+# 2026-12-09
+
+## prompt as taken
+
+Director: *«the ini interaction with the harness, log/mat-agt may need extra context or
+explanation; add prompt verification by restating early after prompt what is the taken prompt.»*
+Taken as two changes to the files every copy inherits, not to ini's own habits alone: (1) say how a
+round, the two logs and the harness relate — who writes which log, what `now.md` compresses, how
+the anchors steer while the logs record; (2) make the restatement a step of every round, a few
+lines stating what the prompt was taken to mean before the work starts. Out of scope: a new gate
+(the harness budgets and the copy's rendered contract are enough) and any project-specific wording,
+since ini is publishable. Binding: knowledge lives in the root files, a copy gets it through
+`skills/kickoff/templates/`, and every rule that can fail is seen to fail.
+
+## the two logs, and the prompt restated before work
+
+Phase: compress (a procedure the last rounds ran on the director's side, written where both voices
+can see it).
+
+- **The round** (`AGENTS.md`): a new section states how a session moves — two voices never mixed,
+  `log/mat.md` the director's prompt in his words and `log/agt.md` the agent's round, with `now.md`
+  the only compression of both; and the habit: **verify the prompt before working**, a few lines
+  restating what is taken, what is out and what binds it, checked against the log, asking when the
+  restatement and the prompt disagree. The current round's restatement opened with the same
+  reading: the interaction between ini, the harness and the two logs needs context, and a prompt
+  taken wrong costs the whole round, so it is cheap to state early.
+- **Carried to every copy** (`skills/kickoff/templates/AGENTS.md.tmpl`): the `## log` bullets gain
+  the same two-voice rule and the same one-line compression, and `## do` gains the restatement rule
+  first. `ini`'s own `AGENTS.md` keeps the longer form because it explains the repository, not only
+  the round.
+- **The first round log opens with it** (`skills/kickoff/templates/log/agt.md.tmpl`): a copy's
+  `log/agt.md` starts with `## prompt as taken`, so the first entry is the restatement, not a
+  greeting.
+- **Witness**: `ci/tests/test_start.py` renders a copy and asserts the two log names, the two-voice
+  sentence, the `now.md` rule, the restatement rule and that opening heading are all in it;
+  removing a template rule turns it red (seen).
+
+Measured: no skill, gate or template names a project; `AGENTS.md` 104/120 lines, the template
+103/120, every skill under 150 and `wiki/learnings.md` 100/160, so nothing had to be paid for.
+
+# 2026-12-09
+
+## prompt as taken
+
+Director: *«prepare to publish and commit-push.»* Taken as the publishing pass: the repository read
+cold by a stranger who has never heard of ini — the front page, the clone line, the licence, the
+description GitHub shows — then the tree proved green and pushed to `main`. Out of scope: a release
+or tag, a rename, and any new knowledge a round would harvest. Binding: the repository is public
+already, so the pass is a check (nothing local, nothing project-specific, nothing unproved) and not
+a rewrite; and `main` must stay deployable, so the pre-push hook runs the gates on the commit it
+receives.
+
+## prepare to publish
+
+Phase: compress (a pass that removes friction for a reader, not knowledge).
+
+- **`README.md`**: the clone line dropped `--depth 1`. A shallow clone has no history to pull
+  against, and `skills/harvest` tells an agent to refresh a local clone (`git -C ini pull`) — the
+  front page was contradicting the skill. The start section now says to point an agent at
+  `AGENTS.md` and ask for the kickoff, which is how the knowledge is actually taken.
+- **Checked, not changed**: every link and command in `README.md` and `AGENTS.md` resolves
+  (`python -m ci gates --list` prints the 13 descriptions, `--prove` runs as documented); the licence
+  is MIT; `.gitignore` keeps `.idea/` and `.obsidian/` out wholesale; no tracked file carries a
+  home path, a machine name, a credential or a project name — the scan is part of the round, and the
+  only match is a fake address in a test fixture.
+- **Considered and dropped**: a fourteenth gate (`iso`, no gate input whose path carries the local
+  date). It was written, witnessed and green — then deleted: a dated ADR in a wiki
+  (`adr/2026-12-01-name.md`) and a dated migration in a package are conventions a project keeps, and
+  a gate that refuses them is more enforcement than a project stays green under. The knowledge it
+  was built from survives as one rule in `log/agt.md` and `wiki/learnings.md`; the gate count stays
+  13 and `--prove` stays 13/13.
+- **The counts in the suite stop being literals**: `ci/tests/test_gates.py` reads `len(GATES)`
+  instead of `12/13` and `13/13`, so adding or removing a gate cannot leave a stale assertion that
+  passes for the wrong reason.
+
+Proved: `uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed; the
+publishability scan over every tracked file is empty. Pushed to `main` through `.githooks/pre-push`.

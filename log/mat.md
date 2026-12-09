@@ -133,3 +133,13 @@ about the model role
 ## prompt
 
 great! commit-push
+
+
+## prompt
+
+the ini interaction with the harness, log/mat-agt may need extra context or explanaition
+add prompt verification by restating early after prompt with is the taken prompt
+
+## prompt
+
+prepare to publish and commit-push
