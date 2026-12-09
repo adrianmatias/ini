@@ -4,10 +4,14 @@ What is true today; rewritten every round.
 
 ## state
 
-- 2026-12-09 (third round): published. `README.md` opens with the mental model — a live
-  cookiecutter for AI agents — states the objective in one sentence, and gives the two ways in
-  (start from a copy, distil into an ongoing project) without naming a project. The clone no longer
-  shallow-fetches: a copy keeps the whole tree, so a later `git -C ini pull` works from it.
+- 2026-12-09 (third round): published, at `4a77d43` on `main`. `README.md` opens with the mental
+  model — a live cookiecutter for AI agents — states the objective in one sentence, and gives the
+  two ways in (start from a copy, distil into an ongoing project) without naming a project. The
+  clone no longer shallow-fetches: a copy keeps the whole tree, so a later `git -C ini pull` works
+  from it. GitHub now carries the one-line description and eight topics (`agent-harness`,
+  `ai-agents`, `code-quality`, `cookiecutter`, `domain-driven-design`, `python`, `skills`,
+  `template`); the cold read — every relative link resolves, every printed command exists — is
+  clean.
 - 2026-12-09 (second round): a round has two voices kept apart — `log/mat.md` the director's prompt
   in his words, `log/agt.md` the agent's round — and `now.md` is their only compression. The prompt
   is restated before work: what is taken, what is out, what binds it (`AGENTS.md` §the round, and

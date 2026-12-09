@@ -288,6 +288,13 @@ Phase: compress (a pass that removes friction for a reader, not knowledge).
 - **The counts in the suite stop being literals**: `ci/tests/test_gates.py` reads `len(GATES)`
   instead of `12/13` and `13/13`, so adding or removing a gate cannot leave a stale assertion that
   passes for the wrong reason.
+- **The repository's own front door** (`gh repo edit`): GitHub showed no description and no topics,
+  which is what a visitor meets before the `README`. It now carries the mental model in one line and
+  eight topics — the discovery surface, not knowledge, so nothing in the tree records it but this
+  line.
+- **The cold read**: every relative link in every tracked `.md` resolves, and every `python -m ci`
+  command the docs print is one the CLI answers (`gates`, `gates --prove`, `gates --adopt`,
+  `domain --write`). Nothing broken to fix.
 
 Proved: `uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed; the
 publishability scan over every tracked file is empty. Pushed to `main` through `.githooks/pre-push`.
