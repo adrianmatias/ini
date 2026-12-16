@@ -39,6 +39,9 @@ another project goes up to ini (`skills/harvest`). Budget 160 lines (harness gat
 - **Pair conjecture registers with log replay and a falsifier, or they stall into lore.** Standalone
   conjecture boards went stale until coupled to `skills/dream` replay, machine-grounded quote
   checks, and explicit refutation conditions (2026-11-20).
+- **A falsifier the claim's own success satisfies is not a falsifier.** State the condition so it
+  fires on what would show the claim wrong — the event arriving too early, or the silence after it
+  — never on the success the claim predicts (2026-12-15).
 
 ## 3. Generated artifacts are claims
 
@@ -82,7 +85,8 @@ another project goes up to ini (`skills/harvest`). Budget 160 lines (harness gat
 - **Pin the tier, never the model.** A role buys a route at an effort from one of two purses: bulk
   runs parallel lanes on a cheap per-token API (two plan-quota fan-outs died in three minutes,
   2026-11-11), targeted synthesis gets the paid route (2026-11-19), and the critic is whichever
-  family did not write it (2026-12-09).
+  family did not write it (2026-12-09); a route that lost on our own work leaves the table whatever
+  its leaderboard says (2026-12-16).
 - **Package lanes compress packages; concepts that span packages need one lane per concept.** Eight
   package lanes took 5 % out; the cross-package concepts went in a second wave (2026-11-12).
 
@@ -101,3 +105,7 @@ another project goes up to ini (`skills/harvest`). Budget 160 lines (harness gat
 - **Rehearse the service the way the target host runs it.** `sudo` vs `systemd`, stop timeouts,
   browser waits and swap limits hide regressions that only real service-context rehearsal catches
   (2026-11-19).
+- **A copy's contract must name the files the copy has.** A template that renders the director's
+  log as `log/{{owner}}.md` while `AGENTS.md` still pointed at the source repository's `log/agt.md`
+  left every copy with a dead pointer and no stated round rule (2026-12-09; found by the first
+  project that distilled it in).

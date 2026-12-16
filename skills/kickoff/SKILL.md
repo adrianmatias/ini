@@ -20,7 +20,8 @@ red while any kickoff placeholder is left in an anchor: work starts after the ob
    `uv_build`, so `uv sync` installs the package and its run scripts resolve.
 3. `## roles and models` in `AGENTS.md`: the director's row, and each tier's route, effort and
    purse as this project will buy them (the template's rows are the fallback); the critic stays a
-   family to be chosen per pass, not a pin.
+   family to be chosen per pass, not a pin. The same edit writes the copy's `## log` in its own
+   words: the director's log is `log/<owner>.md`, and no line points at a file the copy lacks.
 4. `git config core.hooksPath .githooks`, `uv run python -m ci domain --write`, then
    `uv run python -m ci gates`: red only on the kickoff placeholders, which the steps below answer.
 

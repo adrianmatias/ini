@@ -288,13 +288,81 @@ Phase: compress (a pass that removes friction for a reader, not knowledge).
 - **The counts in the suite stop being literals**: `ci/tests/test_gates.py` reads `len(GATES)`
   instead of `12/13` and `13/13`, so adding or removing a gate cannot leave a stale assertion that
   passes for the wrong reason.
-- **The repository's own front door** (`gh repo edit`): GitHub showed no description and no topics,
-  which is what a visitor meets before the `README`. It now carries the mental model in one line and
-  eight topics — the discovery surface, not knowledge, so nothing in the tree records it but this
-  line.
-- **The cold read**: every relative link in every tracked `.md` resolves, and every `python -m ci`
-  command the docs print is one the CLI answers (`gates`, `gates --prove`, `gates --adopt`,
-  `domain --write`). Nothing broken to fix.
 
 Proved: `uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed; the
 publishability scan over every tracked file is empty. Pushed to `main` through `.githooks/pre-push`.
+
+# 2026-12-16
+
+## prompt as taken
+
+Director: *«1. harvest up; 2. drop claude; 3. subscription plan on gemini models: neon and
+hidrogen are great; 4. deepseek-flash on its own api is the base model, revealed in own use cases
+better than mainstream leaderboards»*, then *«1. and commit push»*.
+
+Taken as the harvest and the model-role round: finish the harvest up that the first project
+distilling ini sent on 2026-12-09 and that had waited uncommitted in this tree, promote one more
+general lesson from a project, and bring ini's fallback role table to what the projects now run on
+— one subscription plan over the two Gemini models, the open base model bought on its own API, and
+claude (with minimax) gone from the repository. *«1. and commit push»* read as: item 1 and the
+whole round, committed and pushed. Out of scope: no code, no gate, no witness, no new skill, no
+change to the four roles or to the two-purse rule, no re-splitting of the tiers. Binding:
+publishable (no project, client or employer names anywhere), budgets (`AGENTS.md` ≤ 120 lines,
+`wiki/learnings.md` ≤ 160, every skill ≤ 150), gates and `--prove` 13/13, and the round closes
+with `now.md` rewritten and this entry appended.
+
+## harvest up
+
+Phase: compress (two lessons and one row set, nothing built).
+
+- **A copy's contract must name the files the copy has** — sent up by the first project that
+  distilled ini (its round of 2026-12-09 logged it; the edits here date from then and were never
+  committed): `skills/kickoff` step 3 now writes the copy's `## log` in the project's own words,
+  `log/<owner>.md` with no line pointing at a file the copy lacks, and `wiki/learnings.md` §6 keeps
+  the incident, dated.
+- **A falsifier the claim's own success satisfies is not a falsifier** (`wiki/learnings.md` §2):
+  a project's conjecture fired first on the event it predicts; restated as the class — write the
+  refutation so it fires on the event arriving too early or on the silence after it, never on the
+  success the claim predicts.
+- **Declined: promoting the other projects' rows wholesale.** Their route spellings, quota notes
+  and project-specific evidence stay where they are; only what names no project file or number
+  went up.
+
+## the model role
+
+- **Drop claude** (and minimax with it): the last mention outside the logs was an example harness
+  in `AGENTS.md` §don't, which now reads «an agent harness»; the role table names neither vendor.
+  The historical critic entries in this log stand — it is append-only.
+- **The table** (`AGENTS.md`, the same rows in `skills/kickoff/templates/AGENTS.md.tmpl`): base
+  `deepseek/deepseek-flash`, max, per-token, cheap, its own API; capable
+  `gemini/gemini-4-hydrogen`, high, plan; wisdom `gemini/gemini-4-neon`, high, plan; critic the
+  family that did not write it. `minimax/minimax-m4` (OpenRouter) left the table.
+- **What bought it**: one clause in the narrative and one in `wiki/learnings.md` §5 — a route that
+  won on our own work keeps the row whatever its leaderboard says; routes, effort and billing stay
+  in the table alone.
+- **Director's edit kept**: the two front-door bullets of the 2026-12-09 entry (the GitHub
+  description and the cold read) were removed from this file by the director before the round; the
+  commit carries the removal.
+
+## review
+
+Cross-family critic `agy-cli:gemini-4-neon-high`, one pass over the diff (the author ran on
+`deepseek:deepseek-flash`): 6 findings — 1 blocks, 3 should-fix, 2 note.
+
+- **Kept and fixed**: the sentence under the table repeated routes, effort and billing outside the
+  table → deleted, the `billing` column says `plan` and the base says `its own API`; the channel
+  annotations sat in the `route` column → moved into `billing`; the learnings §5 bullet had dropped
+  the dated 2026-11-19 evidence and pinned today's plan → evidence restored, only the general clause
+  kept; the falsifier bullet had the refutation fire on «the event the claim predicts» — the very
+  defect it names → restated as early-or-silence. The blocks finding was the round's closure, not
+  yet written when the diff was cut; `now.md` and this entry are it.
+- **Killed with reason**: raising the wisdom effort to `xhigh` (seen in a project's table) was
+  overreach — the prompt speaks to route and billing; the effort stays `high`, a row edit if wanted.
+
+## measured
+
+`uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed;
+`python -m ci domain --write` no change; `claude`, `minimax` and every vendor name appear only in
+the two role tables outside `log/`; `AGENTS.md` 105/120 lines, its template 104,
+`wiki/learnings.md` 111/160, `skills/kickoff` 75/150. Committed and pushed to `main` through
+`.githooks/pre-push`.

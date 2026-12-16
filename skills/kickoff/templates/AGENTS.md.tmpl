@@ -31,14 +31,15 @@ round is in; end every round compressed.
 Machine-local config: the roles are portable, the routes are not. Skills speak in roles only
 (`skills/delegate`); edit this table when a provider changes, and keep the roles. A route is
 `vendor/model`, its `:effort` suffix is the tier it is bought at; a provider wanting the bare name
-drops the prefix. Prefer open models (`foundation.md` §sovereignty).
+drops the prefix. Prefer open models (`foundation.md` §sovereignty), and let the route that won on
+your own work, not on a leaderboard, keep the row.
 
 | tier | route ({{date}}) | effort | billing | for |
 |---|---|---|---|---|
 | director | {{owner}} | — | — | direction, judgement, pushes |
-| base | `deepseek/deepseek-flash` | max | per-token, cheap | lanes, bulk, extraction, drafts |
-| capable | `minimax/minimax-m4` ([openrouter](https://openrouter.ai/minimax/minimax-m4)) | high | per-token | plans, merges, code |
-| wisdom | `gemini-hidrogen/neon` | high | plan | judgement nothing cheaper can make |
+| base | `deepseek/deepseek-flash` | max | per-token, cheap, its own API | lanes, bulk, extraction, drafts |
+| capable | `gemini/gemini-4-hydrogen` | high | plan | plans, merges, code |
+| wisdom | `gemini/gemini-4-neon` | high | plan | judgement nothing cheaper can make |
 | critic | the family that did not write it | high | per-token | review, adversarial passes |
 
 The critic is dynamic: whichever family did not write what is judged, never the author's. Billing is

@@ -51,16 +51,17 @@ lines catches it before the first edit. Ask when the restatement and the prompt 
 
 A default, not a law: the roles are portable, the routes are config. `skills/kickoff` and
 `skills/harvest` write the project's own table when it takes ini in; this one is the fallback when a
-project names none. Prefer open, routable models (`foundation.md` §sovereignty). A route is
-`vendor/model`, and its `:effort` suffix is the tier the route is bought at; a provider that wants
-the bare name drops the prefix. A retired route is expected — replace the row, keep the role.
+project names none. Prefer open, routable models (`foundation.md` §sovereignty), and let the route
+that won on your own work, not on a leaderboard, keep the row. A route is `vendor/model`, and its
+`:effort` suffix is the tier the route is bought at; a provider that wants the bare name drops the
+prefix. A retired route is expected — replace the row, keep the role.
 
 | tier | route (2026-12) | effort | billing | for |
 |---|---|---|---|---|
 | director | mat | — | — | direction, judgement, pushes |
-| base | `deepseek/deepseek-flash` | max | per-token, cheap | lanes, bulk, extraction, drafts |
-| capable | `minimax/minimax-m4` ([openrouter](https://openrouter.ai/minimax/minimax-m4)) | high | per-token | the integrator's work: plans, merges, code |
-| wisdom | `gemini-hidrogen/neon` | high | plan | judgement nothing cheaper can make |
+| base | `deepseek/deepseek-flash` | max | per-token, cheap, its own API | lanes, bulk, extraction, drafts |
+| capable | `gemini/gemini-4-hydrogen` | high | plan | the integrator's work: plans, merges, code |
+| wisdom | `gemini/gemini-4-neon` | high | plan | judgement nothing cheaper can make |
 | critic | the family that did not write it | high | per-token | review, adversarial passes |
 
 The critic is dynamic: whichever family did not write what is judged, never the author's — a
@@ -87,8 +88,8 @@ The skills every copy keeps:
 ## don't
 
 - Don't add a gate without a witness, or a skill without trimming one when the knowledge is near budget.
-- Don't make ini depend on a harness (Hermes, Claude Code, pi) or become an installable package:
-  skills are plain files, and the gates run from the tree.
+- Don't make ini depend on an agent harness or become an installable package: skills are plain
+  files, and the gates run from the tree.
 - Don't pin a vendor into a skill or a gate: models, routes, effort and billing live in the
   project's `## roles and models` table alone.
 - Don't commit or push unless mat says so.

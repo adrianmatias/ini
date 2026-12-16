@@ -4,32 +4,29 @@ What is true today; rewritten every round.
 
 ## state
 
-- 2026-12-09 (third round): published, at `4a77d43` on `main`. `README.md` opens with the mental
-  model — a live cookiecutter for AI agents — states the objective in one sentence, and gives the
-  two ways in (start from a copy, distil into an ongoing project) without naming a project. The
-  clone no longer shallow-fetches: a copy keeps the whole tree, so a later `git -C ini pull` works
-  from it. GitHub now carries the one-line description and eight topics (`agent-harness`,
-  `ai-agents`, `code-quality`, `cookiecutter`, `domain-driven-design`, `python`, `skills`,
-  `template`); the cold read — every relative link resolves, every printed command exists — is
-  clean.
-- 2026-12-09 (second round): a round has two voices kept apart — `log/mat.md` the director's prompt
-  in his words, `log/agt.md` the agent's round — and `now.md` is their only compression. The prompt
-  is restated before work: what is taken, what is out, what binds it (`AGENTS.md` §the round, and
-  the same rules in `skills/kickoff/templates/AGENTS.md.tmpl`, so every copy carries them; a copy's
-  `log/agt.md` opens with `## prompt as taken`).
-- 2026-12-09 (first round): the model role is malleable config, not doctrine: four tiers (base,
-  capable, wisdom, critic) with a route, effort and purse each, written by the kickoff or the
-  harvest, `AGENTS.md` the fallback. The critic is the family that did not write the item; the
-  default pattern is none. `vendor/model` with an `:effort` suffix; plans and per-token money are two
-  purses.
+- 2026-12-16: the model-role table is what the projects run on — the open base model on its own
+  API, capable and wisdom on one subscription plan over the two Gemini models, the critic the
+  family that did not write it. claude and minimax are out of the repository, including the
+  example harness `AGENTS.md` §don't named. ini's fallback table and the kickoff's template carry
+  the same rows.
+- 2026-12-16: the first harvest up landed — a copy's contract must name the files the copy has
+  (`skills/kickoff` step 3 writes the copy's `## log`; `wiki/learnings.md` §6), and a falsifier the
+  claim's own success satisfies is not a falsifier (§2). Both had waited uncommitted since
+  2026-12-09.
+- 2026-12-09: published at `9bc1c2c` on `main` — the front page opens with the mental model, the
+  clone keeps its history, GitHub carries the one-line description and eight topics, the cold read
+  is clean. A round keeps two voices apart (the director's prompt, the agent's reply), restates
+  its prompt before work, and compresses into this file. The model role is malleable config: four
+  tiers, a route, an effort and a purse each, written by the kickoff or the harvest.
 - Unchanged and still true: the knowledge at the root, `wiki/conjectures.md`, `ci/` (13 gates, all
-  witnessed, the ratchet, the ontology), `.githooks/pre-push`, the kickoff templates. No project,
-  client or employer names anywhere in the repository, logs included — checked before the push.
+  witnessed, the ratchet, the ontology), `.githooks/pre-push`, the kickoff templates, `README.md`.
+  No project, client or employer names anywhere in the repository, logs included.
 
 ## next
 
-1. The first adoption outside this repository (`skills/harvest`, *down*): a new project from a copy,
-   and an ongoing one through the two steps. That is the evidence c1 and c3 wait for.
+1. The first adoption outside this repository runs (`skills/harvest`, *down*): an ongoing project
+   carries the 13 gates green and took the knowledge in. Bring this round's table into it, and
+   start one new project from a copy — the evidence c1 and c3 wait for.
 2. Test distilling the harness into an older runtime (pre-3.14), where `c3` is decided.
 3. Read `skills/delegate` against a real fan-out before trusting its patterns again.
 

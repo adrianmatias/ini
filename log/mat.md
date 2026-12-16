@@ -143,3 +143,16 @@ add prompt verification by restating early after prompt with is the taken prompt
 ## prompt
 
 prepare to publish and commit-push
+
+# 2026-12-16
+
+## prompt
+
+1. harvest up
+2. drop claude
+3. subscription plan on gemini models: neon and hidrogen are great
+4. deepseek-flash on its own api is the base model, revealed in own use cases better than mainstream leaderboards
+
+## prompt
+
+1. and commit push
