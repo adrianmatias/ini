@@ -156,3 +156,7 @@ prepare to publish and commit-push
 ## prompt
 
 1. and commit push
+## prompt
+
+1. protect main branch, require my approval of a pr for others to commit there
+2. we can commit on main

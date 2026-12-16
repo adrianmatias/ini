@@ -4,6 +4,10 @@ What is true today; rewritten every round.
 
 ## state
 
+- 2026-12-16 (second round): `main` is protected on GitHub — a pull request with the director's
+  approval for anyone else, and he commits on `main` directly (administrators are exempt, so the
+  pre-push hook is still his gate). No force pushes, no deletions, stale approvals dismissed.
+  Stated where each reader meets it: `README.md` §contributing and `AGENTS.md` §don't.
 - 2026-12-16: the model-role table is what the projects run on — the open base model on its own
   API, capable and wisdom on one subscription plan over the two Gemini models, the critic the
   family that did not write it. claude and minimax are out of the repository, including the

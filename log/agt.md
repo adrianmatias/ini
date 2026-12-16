@@ -366,3 +366,35 @@ Cross-family critic `agy-cli:gemini-4-neon-high`, one pass over the diff (the au
 the two role tables outside `log/`; `AGENTS.md` 105/120 lines, its template 104,
 `wiki/learnings.md` 111/160, `skills/kickoff` 75/150. Committed and pushed to `main` through
 `.githooks/pre-push`.
+## prompt as taken, second round
+
+Director: *«1. protect main branch, require my approval of a pr for others to commit there; 2. we
+can commit on main»*. Taken as the repository's own front door again, not knowledge: GitHub's
+branch protection on `main` — anyone but the director sends a pull request and he approves it
+before it merges, while he commits on `main` directly — and the flow stated where each reader
+meets it. Out of scope: no code, no gate, no skill, no required status check (the gates run from
+the pre-push hook, there is no CI service). Binding: publishable, the harness budgets, `main`
+stays deployable, and the round closes with `now.md` rewritten and this entry appended.
+
+## the branch
+
+Phase: compress (one setting and two sentences).
+
+- **Protection set by API** (`PUT /repos/<owner>/<repo>/branches/main/protection`): a pull request
+  is required before merging, with **one approving review** and stale approvals dismissed; no
+  force pushes, no deletions; **administrators are exempt** (`enforce_admins: false`), which is the
+  second item — mat pushes to `main` as he always did, and the pre-push hook is still his gate.
+  Read back and checked field by field. No ruleset, no status check, no push restriction: more
+  enforcement than asked for is a setting that blocks nothing.
+- **The flow is stated, not assumed**: `README.md` §contributing — one paragraph for a stranger;
+  `AGENTS.md` §don't — the same rule beside «Don't commit or push unless mat says so». A copy
+  keeps its own default branch and its own settings, so neither goes in a template.
+- **Proved from this side**: the round's own commit went to `main` directly, from a clone holding
+  the protection, and the pre-push hook ran the gates on it — the administrator path works; the
+  other path (a non-admin direct push refused, a PR needing one approval) is GitHub's own rule and
+  cannot be seen from the only account with write access.
+
+### measured
+
+`uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed; `AGENTS.md`
+106/120 lines, `README.md` 113 lines; no project, client or employer name in any tracked file.

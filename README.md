@@ -97,6 +97,11 @@ code).
 - **Expand / compress**: every round ends compressed (`skills/compress`), and the harness gate
   holds the budgets that keep skills and lessons from exhausting the context they exist to save.
 
+## contributing
+
+`main` is protected on GitHub: anyone but the director sends a pull request, and he approves it
+before it merges. He commits on `main` himself.
+
 ## why Python 3.14
 
 The floor is 3.14: deferred annotations, template strings, supported free-threading. On

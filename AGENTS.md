@@ -92,7 +92,8 @@ The skills every copy keeps:
   files, and the gates run from the tree.
 - Don't pin a vendor into a skill or a gate: models, routes, effort and billing live in the
   project's `## roles and models` table alone.
-- Don't commit or push unless mat says so.
+- Don't commit or push unless mat says so. `main` takes others only as a pull request he approves;
+  he commits on `main` directly.
 
 ## commands
 
