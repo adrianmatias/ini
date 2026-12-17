@@ -398,3 +398,36 @@ Phase: compress (one setting and two sentences).
 
 `uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed; `AGENTS.md`
 106/120 lines, `README.md` 113 lines; no project, client or employer name in any tracked file.
+
+# 2026-12-17
+
+## restatement
+
+Add cohesive crystal/lattice visual assets for `ini` (`assets/ini-{banner,architecture,triad,icon,icon-mono}.svg`
+plus raster icons), share the canonical Sovereign Triad visualization (`ini-triad.svg`) with `phi`
+and `wit` under `distill-dont-link`, document the triad and visual identity in `README.md`, audit
+cross-family, verify all gates green, and hold local changes uncommitted for the director's review.
+
+## crystal visual suite & triad surface
+
+Phase: expand -> compress.
+
+- **Added `assets/` (`7` files):** `ini-banner.svg` (`1200x360`, raw-entropy scatter `#F87171` to
+  cobalt crystal seed `#4C8BF5` to ordered lattice `#4AD6CE`, with verbatim low-entropy epigraph),
+  `ini-architecture.svg` (`1200x520`, 6-tier steering ladder, 13 witness-proven gates + `--prove`,
+  bidirectional distillation), `ini-triad.svg` (`1200x560`, byte-identical to `phi-triad.svg` and
+  `wit-triad.svg`, `sha256: 1428d8dbc6cd`), `ini-icon.svg`, `ini-icon-mono.svg`, `ini-icon.png`
+  (`512x512`), and `ini-icon-64.png` (`64x64`).
+- **Updated `README.md`:** added hero banner, architecture graphic, `## the triad (ini · phi · wit)`
+  with `ini-triad.svg` and links to `taoaieng.io/pub/infog/triad/`, and `## visual identity`.
+- **Cross-family review (`deepseek:deepseek-flash` @ `high`, author Gemini):** accepted and fixed
+  `882 L` 11-file reproducibility formula (`foundation.md` 104 + `code-standard.md` 104 +
+  `wiki/learnings.md` 111 + 8 `skills/*/SKILL.md` 563), unified `distill-dont-link` and
+  `122 nodes, 356 edges, 62 tensions`, named the `#F87171` entropy swatch, and rewrapped prose at
+  `<= 100` cols. Flagged `git add assets/ README.md` for commit time (uncommitted by design).
+
+### measured
+
+`uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed; headless Chromium
+`getBBox()` `0` overflows (`pad >= 8px`) across `ini-banner.svg`, `ini-architecture.svg`, and
+`ini-triad.svg`; zero cross-repo file links or private names. Held locally uncommitted.

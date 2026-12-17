@@ -4,6 +4,10 @@ What is true today; rewritten every round.
 
 ## state
 
+- 2026-12-17: added crystal/lattice visual assets (`assets/ini-{banner,architecture,triad,icon,icon-mono}.svg` + PNGs) and the Triad section in `README.md` (with `ini-triad.svg` byte-identical
+  to `phi-triad.svg` and `wit-triad.svg`, `sha256: 1428d8dbc6cd`). Cross-family reviewed
+  (`deepseek-flash` @ `high`), `13/13` gates + `--prove` + `19` tests green. Held uncommitted
+  for director sign-off (remember `git add assets/ README.md log/agt.md now.md`).
 - 2026-12-16 (second round): `main` is protected on GitHub — a pull request with the director's
   approval for anyone else, and he commits on `main` directly (administrators are exempt, so the
   pre-push hook is still his gate). No force pushes, no deletions, stale approvals dismissed.

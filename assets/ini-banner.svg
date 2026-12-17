@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>ini: crystal seed lattice banner</title>
+  <desc>Generative entropy crystallizing through a cobalt lattice seed into typed, witness-proven engineering.</desc>
+  <defs>
+    <radialGradient id="iniSky" cx="0.24" cy="0.50" r="0.82">
+      <stop offset="0%" stop-color="#13203B"/>
+      <stop offset="52%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </radialGradient>
+    <radialGradient id="seedGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#4C8BF5" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#6EE7B7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="iniGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#334155" opacity="0.26"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="356" rx="18" fill="url(#iniSky)" stroke="#23324D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="356" rx="18" fill="url(#iniGrid)"/>
+  <rect x="10" y="10" width="1180" height="340" rx="12" fill="none" stroke="#4C8BF5" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Left visual: Chaos -> Crystal Seed -> Ordered Lattice -->
+  <circle cx="260" cy="180" r="145" fill="url(#seedGlow)"/>
+  <circle cx="68" cy="72" r="2.2" fill="#F87171" fill-opacity="0.35"/><line x1="68" y1="72" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.11" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="92" cy="118" r="1.8" fill="#F87171" fill-opacity="0.42"/><line x1="92" y1="118" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.13" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="56" cy="152" r="2.6" fill="#F87171" fill-opacity="0.3"/><line x1="56" y1="152" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.10" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="112" cy="86" r="1.6" fill="#F87171" fill-opacity="0.48"/><line x1="112" y1="86" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.15" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="78" cy="224" r="2.4" fill="#F87171" fill-opacity="0.36"/><line x1="78" y1="224" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.12" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="104" cy="268" r="2.0" fill="#F87171" fill-opacity="0.32"/><line x1="104" y1="268" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.10" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="62" cy="294" r="1.7" fill="#F87171" fill-opacity="0.28"/><line x1="62" y1="294" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.09" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="128" cy="198" r="2.2" fill="#F87171" fill-opacity="0.5"/><line x1="128" y1="198" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.16" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="96" cy="168" r="1.9" fill="#F87171" fill-opacity="0.45"/><line x1="96" y1="168" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.14" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="138" cy="128" r="2.1" fill="#F87171" fill-opacity="0.52"/><line x1="138" y1="128" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.17" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="132" cy="242" r="1.9" fill="#F87171" fill-opacity="0.46"/><line x1="132" y1="242" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.15" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="84" cy="96" r="1.5" fill="#F87171" fill-opacity="0.38"/><line x1="84" y1="96" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.12" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="118" cy="304" r="1.6" fill="#F87171" fill-opacity="0.3"/><line x1="118" y1="304" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.10" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="146" cy="76" r="1.8" fill="#F87171" fill-opacity="0.4"/><line x1="146" y1="76" x2="260" y2="180" stroke="#4C8BF5" stroke-opacity="0.13" stroke-width="0.9" stroke-dasharray="3 5"/>
+  <circle cx="396" cy="108" r="3.0" fill="#6EE7B7" fill-opacity="0.45"/><line x1="396" y1="108" x2="396" y2="144" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="396" y1="108" x2="428" y2="108" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="396" cy="144" r="3.0" fill="#6EE7B7" fill-opacity="0.45"/><line x1="396" y1="144" x2="396" y2="180" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="396" y1="144" x2="428" y2="144" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="396" cy="180" r="3.0" fill="#6EE7B7" fill-opacity="0.45"/><line x1="396" y1="180" x2="396" y2="216" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="396" y1="180" x2="428" y2="180" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="396" cy="216" r="3.0" fill="#6EE7B7" fill-opacity="0.45"/><line x1="396" y1="216" x2="396" y2="252" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="396" y1="216" x2="428" y2="216" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="396" cy="252" r="3.0" fill="#6EE7B7" fill-opacity="0.45"/><line x1="396" y1="252" x2="428" y2="252" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="428" cy="108" r="3.0" fill="#6EE7B7" fill-opacity="0.63"/><line x1="428" y1="108" x2="428" y2="144" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="428" y1="108" x2="460" y2="108" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="428" cy="144" r="3.0" fill="#6EE7B7" fill-opacity="0.63"/><line x1="428" y1="144" x2="428" y2="180" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="428" y1="144" x2="460" y2="144" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="428" cy="180" r="3.0" fill="#6EE7B7" fill-opacity="0.63"/><line x1="428" y1="180" x2="428" y2="216" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="428" y1="180" x2="460" y2="180" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="428" cy="216" r="3.0" fill="#6EE7B7" fill-opacity="0.63"/><line x1="428" y1="216" x2="428" y2="252" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><line x1="428" y1="216" x2="460" y2="216" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="428" cy="252" r="3.0" fill="#6EE7B7" fill-opacity="0.63"/><line x1="428" y1="252" x2="460" y2="252" stroke="#4C8BF5" stroke-opacity="0.28" stroke-width="1"/><circle cx="460" cy="108" r="3.0" fill="#6EE7B7" fill-opacity="0.81"/><line x1="460" y1="108" x2="460" y2="144" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><circle cx="460" cy="144" r="3.0" fill="#6EE7B7" fill-opacity="0.81"/><line x1="460" y1="144" x2="460" y2="180" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><circle cx="460" cy="180" r="3.0" fill="#6EE7B7" fill-opacity="0.81"/><line x1="460" y1="180" x2="460" y2="216" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><circle cx="460" cy="216" r="3.0" fill="#6EE7B7" fill-opacity="0.81"/><line x1="460" y1="216" x2="460" y2="252" stroke="#6EE7B7" stroke-opacity="0.24" stroke-width="1"/><circle cx="460" cy="252" r="3.0" fill="#6EE7B7" fill-opacity="0.81"/>
+  <polygon points="260.0,180.0 166.5,126.0 260.0,72.0 353.5,126.0" fill="#60A5FA" fill-opacity="0.22"/>
+  <polygon points="260.0,180.0 353.5,126.0 353.5,234.0 260.0,288.0" fill="#4C8BF5" fill-opacity="0.14"/>
+  <polygon points="260.0,180.0 260.0,288.0 166.5,234.0 166.5,126.0" fill="#1E3A8A" fill-opacity="0.28"/>
+  <polygon points="260.0,72.0 353.5,126.0 353.5,234.0 260.0,288.0 166.5,234.0 166.5,126.0" fill="none" stroke="#60A5FA" stroke-width="2.38" stroke-linejoin="round"/>
+  <polygon points="260.0,130.3 303.0,155.2 303.0,204.8 260.0,229.7 217.0,204.8 217.0,155.2" fill="#0B162C" fill-opacity="0.65" stroke="#93C5FD" stroke-width="1.71" stroke-linejoin="round"/>
+  <line x1="260.0" y1="180.0" x2="260.0" y2="72.0" stroke="#93C5FD" stroke-opacity="0.78" stroke-width="1.62"/>
+  <line x1="260.0" y1="180.0" x2="353.5" y2="126.0" stroke="#4C8BF5" stroke-opacity="0.38" stroke-width="1.62"/>
+  <line x1="260.0" y1="180.0" x2="353.5" y2="234.0" stroke="#93C5FD" stroke-opacity="0.78" stroke-width="1.62"/>
+  <line x1="260.0" y1="180.0" x2="260.0" y2="288.0" stroke="#4C8BF5" stroke-opacity="0.38" stroke-width="1.62"/>
+  <line x1="260.0" y1="180.0" x2="166.5" y2="234.0" stroke="#93C5FD" stroke-opacity="0.78" stroke-width="1.62"/>
+  <line x1="260.0" y1="180.0" x2="166.5" y2="126.0" stroke="#4C8BF5" stroke-opacity="0.38" stroke-width="1.62"/>
+  <polygon points="260.0,72.0 353.5,234.0 166.5,234.0" fill="none" stroke="#6EE7B7" stroke-opacity="0.32" stroke-width="1.31" stroke-dasharray="4 4"/>
+  <circle cx="260.0" cy="72.0" r="3.9" fill="#93C5FD"/>
+  <circle cx="353.5" cy="126.0" r="3.9" fill="#6EE7B7"/>
+  <circle cx="353.5" cy="234.0" r="3.9" fill="#93C5FD"/>
+  <circle cx="260.0" cy="288.0" r="3.9" fill="#6EE7B7"/>
+  <circle cx="166.5" cy="234.0" r="3.9" fill="#93C5FD"/>
+  <circle cx="166.5" cy="126.0" r="3.9" fill="#6EE7B7"/>
+  <circle cx="260.0" cy="130.3" r="2.6" fill="#E0F2FE"/>
+  <circle cx="303.0" cy="155.2" r="2.6" fill="#E0F2FE"/>
+  <circle cx="303.0" cy="204.8" r="2.6" fill="#E0F2FE"/>
+  <circle cx="260.0" cy="229.7" r="2.6" fill="#E0F2FE"/>
+  <circle cx="217.0" cy="204.8" r="2.6" fill="#E0F2FE"/>
+  <circle cx="217.0" cy="155.2" r="2.6" fill="#E0F2FE"/>
+  <circle cx="260.0" cy="180.0" r="10.8" fill="#F2C864" fill-opacity="0.22"/>
+  <circle cx="260.0" cy="180.0" r="5.9" fill="#F7DC94" stroke="#F2C864" stroke-width="1"/>
+
+  <!-- Subtle captions under visual -->
+  <text x="86" y="328" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="10.5" fill="#94A3B8">entropy</text>
+  <text x="260" y="328" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#93C5FD">crystal seed</text>
+  <text x="428" y="328" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="10.5" fill="#6EE7B7">lattice</text>
+
+  <!-- Vertical separator -->
+  <line x1="498" y1="36" x2="498" y2="324" stroke="#23324D" stroke-width="1.2"/>
+
+  <!-- Right typography -->
+  <text x="536" y="72" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="2.2">CRYSTAL · SEED · LATTICE · ENTROPY-DECREASING FORCE</text>
+  <text x="536" y="138" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="58" font-weight="700" fill="#F1F5F9">ini</text>
+  <text x="656" y="132" font-family="Inter, system-ui, sans-serif" font-size="19" fill="#CBD5E1">Knowledge in the shape of a fresh repository.</text>
+
+  <text x="536" y="182" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#93C5FD">"Good explanations have low entropy, because a minor</text>
+  <text x="536" y="204" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#93C5FD">rearrangement is meaningful to the whole."</text>
+
+  <!-- 4 compact verified pill badges -->
+  <rect x="536" y="236" width="150" height="38" rx="8" fill="#0D1628" stroke="#4C8BF5" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="611" y="260" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#93C5FD">13/13 --prove</text>
+
+  <rect x="698" y="236" width="144" height="38" rx="8" fill="#0D1628" stroke="#6EE7B7" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="770" y="260" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#6EE7B7">41 AST DAG</text>
+
+  <rect x="854" y="236" width="146" height="38" rx="8" fill="#0D1628" stroke="#E8BA54" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="927" y="260" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#F2C864">882 L specs</text>
+
+  <rect x="1012" y="236" width="146" height="38" rx="8" fill="#0D1628" stroke="#4AD6CE" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1085" y="260" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#67E8F9">0 coupling</text>
+
+  <text x="536" y="314" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" fill="#7C8BA1">objective &gt; foundation &gt; domain &gt; code-standard &gt; gates &gt; code</text>
+</svg>

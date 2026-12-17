@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>ini: monochrome crystal seed lattice mark</title>
+  <polygon points="256.0,78.0 410.2,167.0 410.2,345.0 256.0,434.0 101.8,345.0 101.8,167.0" fill="none" stroke="#E2E8F0" stroke-width="20" stroke-linejoin="round"/>
+  <polygon points="256.0,172.0 328.7,214.0 328.7,298.0 256.0,340.0 183.3,298.0 183.3,214.0" fill="none" stroke="#E2E8F0" stroke-width="14" stroke-linejoin="round"/>
+  <line x1="256" y1="256" x2="256.0" y2="78.0" stroke="#E2E8F0" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="256" x2="410.2" y2="345.0" stroke="#E2E8F0" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="256" x2="101.8" y2="345.0" stroke="#E2E8F0" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="22" fill="#E2E8F0"/>
+</svg>

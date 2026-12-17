@@ -1,6 +1,13 @@
+![ini: crystal seed lattice for entropy-reducing AI engineering](assets/ini-banner.svg)
+
 # ini
 
-A live cookiecutter for AI agents: a repository of knowledge in the shape of a fresh repository.
+> *"Good explanations have low entropy, because a minor rearrangement is meaningful to the whole."* (public X post)
+>
+> *"Sometimes the deepest coherence emerges when brute force meets its mirror in constraint."* (public X post)
+
+A live cookiecutter for AI agents: a repository of knowledge in the shape of a fresh repository,
+acting as a crystal seed and deterministic lattice that decreases generative entropy.
 
 Its objective is to distil current and future learnings and best practices into something ongoing
 and new projects inherit: the principles, the code standard, the lessons, the skills, and thirteen
@@ -58,6 +65,8 @@ The steering ladder every project shares:
 
 ## the gates
 
+![how ini decreases generative entropy: steering ladder, 13 witness-proven gates, and distillation loop](assets/ini-architecture.svg)
+
 `uv run python -m ci gates` runs them; red blocks the change. `--prove` copies the project's gate
 inputs to a scratch directory and links the rest, so a suite that reads data runs there as in the
 tree. It plants one defect per gate in that directory and fails if any gate lets its
@@ -86,6 +95,43 @@ design** (wire models describe their fields: the schema is the prompt), **object
 renders components, entities, kinds and relations from the syntax tree into `domain.md`; a stale
 page is red), and **self-commented code** (modules and classes say what they are; no commented-out
 code).
+
+## the triad (ini · phi · wit)
+
+> *"Human consciousness creates from zero to one, chatbots amplify human intelligence, judgement
+> and wisdom, agentic AI compounds the amplification across iterations beyond the first horizon."*
+> (public X post)
+
+![the sovereign triad working outward](assets/ini-triad.svg)
+
+`ini` is one vertex of a three-repository sovereign AI engineering system that points **outward**
+at real work (production ML systems, evaluation pipelines, research builds, architecture reviews,
+and hard decisions). Each repository stays independent and whole if the other two vanish
+(`distill-dont-link`):
+
+| vertex | motif | repository | role |
+|---|---|---|---|
+| **ini** | crystal · lattice | [github.com/adrianmatias/ini](https://github.com/adrianmatias/ini) | goals and structure: 6-tier steering ladder, AST domain ontology, 13 witness-proven gates |
+| **phi** | golden spiral | [github.com/adrianmatias/phi](https://github.com/adrianmatias/phi) | runtime execution: one recursive `invoke` over an isolated Python REPL, algebraic hooks, live `ExecutionGraph` |
+| **wit** | Orion constellation | [github.com/adrianmatias/wit](https://github.com/adrianmatias/wit) | systems and judgement: traversable claim graph (`122` nodes, `356` edges, `62` held tensions), pure-stdlib BM25 |
+
+Companion interactive maps & essays on `pub`:
+[The Sovereign Triad (`ini · phi · wit`)](https://taoaieng.io/pub/infog/triad/) ·
+[ini: Constraining the Generative](https://taoaieng.io/pub/infog/ini/) ·
+[phi: One Recursive Primitive Over a Framework](https://taoaieng.io/pub/essays/phi/).
+
+## visual identity
+
+`ini` is a crystal seed and deterministic lattice: an entropy-decreasing force that turns raw
+generative variance into typed, verified structure, sharing one dark celestial-slate grammar with
+`phi` (golden spiral) and `wit` (Orion constellation):
+
+| asset | use |
+|---|---|
+| [`assets/ini-banner.svg`](assets/ini-banner.svg) | Hero header: generative entropy crystallizing through the cobalt lattice seed |
+| [`assets/ini-icon.svg`](assets/ini-icon.svg) · [`ini-icon.png`](assets/ini-icon.png) · [`ini-icon-64.png`](assets/ini-icon-64.png) · [`ini-icon-mono.svg`](assets/ini-icon-mono.svg) | Faceted crystal seed icon and monochrome vector mark |
+| [`assets/ini-architecture.svg`](assets/ini-architecture.svg) | Six-tier steering ladder, 13 witness-proven gates (`--prove`), and distillation loop |
+| [`assets/ini-triad.svg`](assets/ini-triad.svg) | Unified Triad diagram (`ini · phi · wit`) pointing outward at AI engineering |
 
 ## learning flows both ways
 

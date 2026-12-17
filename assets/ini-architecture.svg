@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <title>ini: steering ladder, 13 witness-proven gates, and deliberate redundancy</title>
+  <desc>Architecture diagram of ini: six-tier steering ladder, thirteen deterministic gates proven by planted defects, and bidirectional distillation.</desc>
+  <defs>
+    <linearGradient id="iniArchSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10182A"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <marker id="iniArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#60A5FA"/>
+    </marker>
+    <marker id="mintArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#6EE7B7"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="516" rx="16" fill="url(#iniArchSky)" stroke="#23324D" stroke-width="1.5"/>
+  <rect x="10" y="10" width="1180" height="500" rx="12" fill="none" stroke="#4C8BF5" stroke-opacity="0.12" stroke-width="1"/>
+
+  <text x="40" y="46" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="21" font-weight="700" fill="#F1F5F9">how ini decreases generative entropy</text>
+  <text x="40" y="70" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#94A3B8">Authority flows down six tiers; evidence flows up through 13 gates proven able to fail; projects copy and distil with zero coupling.</text>
+
+  <!-- Column 1: 6-Tier Steering Ladder -->
+  <rect x="40" y="94" width="336" height="390" rx="10" fill="#090E1A" stroke="#2A3B59" stroke-width="1.2"/>
+  <text x="58" y="122" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="13" font-weight="700" fill="#93C5FD">1 | 6-tier steering ladder</text>
+
+  <rect x="56" y="138" width="304" height="44" rx="7" fill="#101D36" stroke="#4C8BF5" stroke-opacity="0.7" stroke-width="1.2"/>
+  <text x="72" y="158" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#93C5FD">T1 · objective.md</text>
+  <text x="72" y="174" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">Target, loss, checkable finish line</text>
+
+  <rect x="56" y="192" width="304" height="44" rx="7" fill="#0F1728" stroke="#2A3B59" stroke-width="1"/>
+  <text x="72" y="212" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#E2E8F0">T2 · foundation.md</text>
+  <text x="72" y="228" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">Simplicity, sovereignty, 4 lenses</text>
+
+  <rect x="56" y="246" width="304" height="44" rx="7" fill="#0F1728" stroke="#2A3B59" stroke-width="1"/>
+  <text x="72" y="266" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#E2E8F0">T3 · domain.md (AST DAG)</text>
+  <text x="72" y="282" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">Rendered from code; stale is red</text>
+
+  <rect x="56" y="300" width="304" height="44" rx="7" fill="#0F1728" stroke="#2A3B59" stroke-width="1"/>
+  <text x="72" y="320" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#E2E8F0">T4 · code-standard.md</text>
+  <text x="72" y="336" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">OOP classes, pydantic wire, C901 &lt;= 6</text>
+
+  <rect x="56" y="354" width="304" height="44" rx="7" fill="#0E201D" stroke="#6EE7B7" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="72" y="374" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#6EE7B7">T5 · gates &amp; tests (ci/)</text>
+  <text x="72" y="390" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">13 deterministic gates, CRAP &lt;= 8</text>
+
+  <rect x="56" y="408" width="304" height="44" rx="7" fill="#0F1728" stroke="#243450" stroke-width="1"/>
+  <text x="72" y="428" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="12" font-weight="700" fill="#94A3B8">T6 · implementation</text>
+  <text x="72" y="444" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#64748B">Lower tiers yield on conflict</text>
+
+  <text x="208" y="472" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="10.5" fill="#60A5FA">steering down | checkable findings up</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="376" y1="289" x2="416" y2="289" stroke="#60A5FA" stroke-width="2" marker-end="url(#iniArr)"/>
+
+  <!-- Column 2: 13 Witness-Proven Gates (Crystal Lattice) -->
+  <rect x="424" y="94" width="352" height="390" rx="10" fill="#090E1A" stroke="#6EE7B7" stroke-opacity="0.48" stroke-width="1.3"/>
+  <text x="442" y="122" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="13" font-weight="700" fill="#6EE7B7">2 | 13 witness-proven gates</text>
+
+  <rect x="440" y="138" width="320" height="62" rx="7" fill="#0F1728" stroke="#243450" stroke-width="1"/>
+  <text x="456" y="159" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#93C5FD">domain · types · annotations</text>
+  <text x="456" y="177" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">Self-described wire fields, ty strict,</text>
+  <text x="456" y="191" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">no Any leaks, live AST ontology DAG</text>
+
+  <rect x="440" y="210" width="320" height="62" rx="7" fill="#0F1728" stroke="#243450" stroke-width="1"/>
+  <text x="456" y="231" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#93C5FD">shape · surface · complexity</text>
+  <text x="456" y="249" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">No eval/exec/pickle/TypedDict, classes</text>
+  <text x="456" y="263" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">over function piles, McCabe C901 &lt;= 6</text>
+
+  <rect x="440" y="282" width="320" height="62" rx="7" fill="#0F1728" stroke="#243450" stroke-width="1"/>
+  <text x="456" y="303" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#93C5FD">lint · docs · duplication · deadcode</text>
+  <text x="456" y="321" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">ruff, symilar (6-line clone cap),</text>
+  <text x="456" y="335" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">vulture unused code, docstrings</text>
+
+  <rect x="440" y="354" width="320" height="58" rx="7" fill="#0F1728" stroke="#243450" stroke-width="1"/>
+  <text x="456" y="375" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#93C5FD">harness · behaviour · crap &lt;= 8</text>
+  <text x="456" y="393" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">AGENTS &lt;= 120L, skills &lt;= 150L, pytest</text>
+
+  <rect x="440" y="422" width="320" height="48" rx="7" fill="#0E201D" stroke="#6EE7B7" stroke-opacity="0.7" stroke-width="1.2"/>
+  <text x="600" y="443" text-anchor="middle" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#6EE7B7">--prove: 13 planted defects -&gt; 13 red</text>
+  <text x="600" y="460" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">A gate is real only after you watch it fail.</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="776" y1="289" x2="816" y2="289" stroke="#6EE7B7" stroke-width="2" marker-end="url(#mintArr)"/>
+
+  <!-- Column 3: Seed, Distillation & Ratchet -->
+  <rect x="824" y="94" width="336" height="390" rx="10" fill="#090E1A" stroke="#E8BA54" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="842" y="122" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="13" font-weight="700" fill="#F2C864">3 | seed &amp; distillation loop</text>
+
+  <rect x="840" y="138" width="304" height="78" rx="7" fill="#0F1728" stroke="#4C8BF5" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="856" y="159" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#93C5FD">Fresh project (skills/kickoff)</text>
+  <text x="856" y="178" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">Copy repo, render templates, name</text>
+  <text x="856" y="194" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">objective. Zero link back to ini.</text>
+
+  <rect x="840" y="228" width="304" height="78" rx="7" fill="#0F1728" stroke="#6EE7B7" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="856" y="249" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#6EE7B7">Ongoing repo (harvest down)</text>
+  <text x="856" y="268" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">Distil by meaning, --adopt debt once;</text>
+  <text x="856" y="284" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">ceilings.json ratchets down only.</text>
+
+  <rect x="840" y="318" width="304" height="72" rx="7" fill="#0F1728" stroke="#E8BA54" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="856" y="339" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F2C864">Proven lessons (harvest up)</text>
+  <text x="856" y="358" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#CBD5E1">Rule held in 2+ repos moves up,</text>
+  <text x="856" y="374" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">names stripped, budgets paid.</text>
+
+  <rect x="840" y="402" width="304" height="68" rx="7" fill="#111A2C" stroke="#2A3B59" stroke-width="1"/>
+  <text x="856" y="423" font-family="JetBrainsMono Nerd Font, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">Walking skeleton -&gt; code</text>
+  <text x="856" y="442" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">Move repeatable LLM steps into typed</text>
+  <text x="856" y="457" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94A3B8">code; keep LLM for judgement only.</text>
+</svg>
