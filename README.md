@@ -157,3 +157,9 @@ wire, frozen dataclasses inside, beartype only at a seam that hands back `Any`.
 
 ini is its own first project: `uv run python -m ci gates` and `--prove` hold it to the knowledge it
 carries.
+
+## license
+
+[MITNC-1.0](LICENSE): MIT-style terms for every user except the excluded party the license
+names, with text-and-data-mining rights reserved. Vendored third-party code keeps its own
+license.

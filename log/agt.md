@@ -431,3 +431,37 @@ Phase: expand -> compress.
 `uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed; headless Chromium
 `getBBox()` `0` overflows (`pad >= 8px`) across `ini-banner.svg`, `ini-architecture.svg`, and
 `ini-triad.svg`; zero cross-repo file links or private names. Held locally uncommitted.
+
+# 2026-12-20
+
+## restatement
+
+Apply MITNC-1.0 to `ini` and harvest the license rule into the knowledge (`foundation.md`
+section sovereignty, `README.md`), keeping vendored third-party notices; out of scope: code,
+gates, skills, and the model-role table already current. Binding: publishable, budgets, 13/13 +
+`--prove`.
+
+## license
+
+Phase: compress (one rule, three files).
+
+- **`LICENSE`** replaced with MITNC-1.0 (upstream text, `Copyright (c) 2026 Adrian Matias`).
+- **`pyproject.toml`** now carries `license = "LicenseRef-MITNC-1.0"` and
+  `license-files = ["LICENSE"]`.
+- **`foundation.md` section sovereignty** gains one bullet: open work is licensed `MITNC-1.0`
+  (MIT-style for every user except the excluded party the license names, text-and-data-mining
+  rights reserved); root `LICENSE`, package metadata `LicenseRef-MITNC-1.0` with `license-files`,
+  and vendored third-party code keeps its own upstream notice.
+- **`README.md`** gains a `## license` section pointing at `LICENSE`.
+
+### measured
+
+`uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed;
+`domain --write` no change; `AGENTS.md` 106/120, `wiki/learnings.md` 111/160. Held locally
+uncommitted.
+
+## commit push
+
+Prompt (`log/mat.md` 2026-12-20, «commit push each repo»). Committed the MITNC-1.0 round (`LICENSE`,
+`pyproject.toml`, `foundation.md`, `README.md`, `now.md`, this log) and pushed to `origin/main`
+through `.githooks/pre-push` (`13/13` gates on the pushed commit).

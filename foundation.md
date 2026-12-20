@@ -92,6 +92,10 @@ bottleneck — what he reads is concise and complete, and his hours go to direct
   judged does the judging; a pinned critic is the author's blind spot with a second name.
 - **Effort and billing are two dials, and the cheap one does the volume.** Maximum effort on a cheap
   route for bulk; the expensive purse only where judgement is what is bought.
+- **Open work is licensed `MITNC-1.0`.** An MIT-style grant for every user except the excluded
+  party the license names, with text-and-data-mining rights reserved: `LICENSE` at the root, the
+  package metadata `LicenseRef-MITNC-1.0` with `license-files = ["LICENSE"]`, and vendored
+  third-party code keeps its own upstream notice.
 
 ## lenses
 
