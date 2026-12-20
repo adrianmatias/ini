@@ -7,8 +7,8 @@ What is true today; rewritten every round.
 - 2026-12-20: `LICENSE` is MITNC-1.0 (`Copyright (c) 2026 Adrian Matias`, upstream body);
   `pyproject.toml` carries `license = "LicenseRef-MITNC-1.0"` and `license-files = ["LICENSE"]`;
   `foundation.md` section sovereignty states the open-work license bullet; `README.md` has a
-  `## license` section. `13/13` gates, `--prove` `13/13`, `19` tests green; held uncommitted for
-  director sign-off.
+  `## license` section. `13/13` gates, `--prove` `13/13`, `19` tests green; committed and pushed
+  `c80501f` through `.githooks/pre-push` on 2026-12-20.
 - 2026-12-17: added crystal/lattice visual assets (`assets/ini-{banner,architecture,triad,icon,icon-mono}.svg` + PNGs) and the Triad section in `README.md` (with `ini-triad.svg` byte-identical
   to `phi-triad.svg` and `wit-triad.svg`, `sha256: 1428d8dbc6cd`). Cross-family reviewed
   (`deepseek-flash` @ `high`), `13/13` gates + `--prove` + `19` tests green; committed `f1ce1a1`.
