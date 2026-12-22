@@ -42,6 +42,10 @@ another project goes up to ini (`skills/harvest`). Budget 160 lines (harness gat
 - **A falsifier the claim's own success satisfies is not a falsifier.** State the condition so it
   fires on what would show the claim wrong — the event arriving too early, or the silence after it
   — never on the success the claim predicts (2026-12-15).
+- **Separate verification from display, or provenance becomes a style bug.** Treating data
+  provenance («compute, don't compose») as a prose rule flooded essays with receipts and inline
+  audit stamps; patching it with a number-budget rule then gutted diagrams and maps. Condition
+  provenance to accuracy, and let genre decide what belongs on the page (2026-12-21, 2026-12-22).
 
 ## 3. Generated artifacts are claims
 

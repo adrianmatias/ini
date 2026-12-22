@@ -160,6 +160,5 @@ carries.
 
 ## license
 
-[MITNC-1.0](LICENSE): MIT-style terms for every user except the excluded party the license
-names, with text-and-data-mining rights reserved. Vendored third-party code keeps its own
+[MIT](LICENSE): full open source, no exceptions. Vendored third-party code keeps its own
 license.

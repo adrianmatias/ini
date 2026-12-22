@@ -92,10 +92,20 @@ bottleneck — what he reads is concise and complete, and his hours go to direct
   judged does the judging; a pinned critic is the author's blind spot with a second name.
 - **Effort and billing are two dials, and the cheap one does the volume.** Maximum effort on a cheap
   route for bulk; the expensive purse only where judgement is what is bought.
-- **Open work is licensed `MITNC-1.0`.** An MIT-style grant for every user except the excluded
-  party the license names, with text-and-data-mining rights reserved: `LICENSE` at the root, the
-  package metadata `LicenseRef-MITNC-1.0` with `license-files = ["LICENSE"]`, and vendored
+- **Open work is licensed `MIT`.** Full open source, no exceptions: an excluded party is an
+  antipattern. `LICENSE` at the root, `license = "MIT"` in the package metadata, and vendored
   third-party code keeps its own upstream notice.
+
+## writing
+
+- **Verify before writing; write by genre.** Check figures, quotes and results at their source and
+  state experimental scope or uncertainty honestly when sample size is small or caveats remain.
+  Verification governs accuracy, never volume; checking a count does not oblige printing it. Let the
+  genre set the form: prose essays lead with the insight and experimental story with sources at the
+  end (no inline audit stamps or commit hashes in running text); conceptual or architecture maps
+  lead with the idea, visual diagrams and real empirical results (no repo-count KPIs or audit pills
+  on design principles); empirical or market field maps keep headline figures and evidence labels
+  where separating data from forecasts is the point.
 
 ## lenses
 

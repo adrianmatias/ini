@@ -4,11 +4,13 @@ What is true today; rewritten every round.
 
 ## state
 
-- 2026-12-20: `LICENSE` is MITNC-1.0 (`Copyright (c) 2026 Adrian Matias`, upstream body);
-  `pyproject.toml` carries `license = "LicenseRef-MITNC-1.0"` and `license-files = ["LICENSE"]`;
-  `foundation.md` section sovereignty states the open-work license bullet; `README.md` has a
-  `## license` section. `13/13` gates, `--prove` `13/13`, `19` tests green; committed and pushed
-  `c80501f` through `.githooks/pre-push` on 2026-12-20.
+- 2026-12-22: replaced the parametric `scale`/`receipt` writing rule with **verify before
+  writing; write by genre** (`foundation.md` `## writing`, Rule 9 restored to engineering only,
+  `skills/kickoff/templates/AGENTS.md.tmpl` `## do`, `wiki/learnings.md` §2). Updated the 2026-12
+  roles table (`gemini/gemini-helium` replacing hydrogen, `gemini/gemini-4-neon`,
+  `deepseek/deepseek-flash` at `max` as main critic when not author). Also carries the 2026-12-21
+  revert of `MITNC-1.0` back to plain `MIT` (`LICENSE`, `pyproject.toml`, `foundation.md`,
+  `README.md`).
 - 2026-12-17: added crystal/lattice visual assets (`assets/ini-{banner,architecture,triad,icon,icon-mono}.svg` + PNGs) and the Triad section in `README.md` (with `ini-triad.svg` byte-identical
   to `phi-triad.svg` and `wit-triad.svg`, `sha256: 1428d8dbc6cd`). Cross-family reviewed
   (`deepseek-flash` @ `high`), `13/13` gates + `--prove` + `19` tests green; committed `f1ce1a1`.

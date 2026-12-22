@@ -7,8 +7,7 @@ name = "ini"
 version = "0.3.0"
 description = "A live cookiecutter for AI agents: knowledge in the shape of a fresh repository"
 readme = "README.md"
-license = "LicenseRef-MITNC-1.0"
-license-files = ["LICENSE"]
+license = "MIT"
 # 3.14 is the floor: deferred annotations, template strings, supported free-threading. Check the
 # dependencies for wheels before moving to 3.15 (`wiki/learnings.md`).
 requires-python = ">=3.14"

@@ -59,13 +59,15 @@ prefix. A retired route is expected — replace the row, keep the role.
 | tier | route (2026-12) | effort | billing | for |
 |---|---|---|---|---|
 | director | mat | — | — | direction, judgement, pushes |
-| base | `deepseek/deepseek-flash` | max | per-token, cheap, its own API | lanes, bulk, extraction, drafts |
-| capable | `gemini/gemini-4-hydrogen` | high | plan | the integrator's work: plans, merges, code |
-| wisdom | `gemini/gemini-4-neon` | high | plan | judgement nothing cheaper can make |
-| critic | the family that did not write it | high | per-token | review, adversarial passes |
+| base | `deepseek/deepseek-flash` | max | per-token pool, shared | lanes, bulk, extraction, drafts |
+| capable | `gemini/gemini-helium` or `gemini/gemini-4-neon` (plan; base route at limit) | high | plan | the integrator's work: plans, merges, code |
+| wisdom | `gemini/gemini-4-neon` (plan; base route at limit) | xhigh | plan | judgement nothing cheaper can make |
+| critic | `deepseek/deepseek-flash` (main, if not author; else `minimax/minimax-m4` or `moonshotai/kimi-k3.1-pro`) | max | per-token pool | review, adversarial passes |
 
 The critic is dynamic: whichever family did not write what is judged, never the author's — a
-runtime pairing, so no gate can hold it. Billing is two purses, not one: bulk never runs on a plan,
+runtime pairing, so no gate can hold it (`deepseek/deepseek-flash` at `max` when it did not author;
+else another family). While the Gemini plan is at its limit, capable and wisdom use the base route.
+Billing is two purses, not one: bulk never runs on a plan,
 a strong per-token route is never spent on bulk, and a row's billing moves only with that row
 (`skills/delegate`). The default pattern is **none** — one session, direct; delegation or a swarm
 only when the task earns it.

@@ -465,3 +465,52 @@ uncommitted.
 Prompt (`log/mat.md` 2026-12-20, «commit push each repo»). Committed the MITNC-1.0 round (`LICENSE`,
 `pyproject.toml`, `foundation.md`, `README.md`, `now.md`, this log) and pushed to `origin/main`
 through `.githooks/pre-push` (`13/13` gates on the pushed commit).
+
+# 2026-12-21
+
+## revert MITNC-1.0 to plain MIT
+
+Prompt (`mat/log/mat.md` 2026-12-21): revert the MIT + no-Claude license to plain MIT; full open
+source, exceptions are an antipattern.
+
+Phase: compress (one license, one rule).
+
+- `LICENSE` restored to plain MIT (`Copyright (c) 2026 Adrian Matias`).
+- `pyproject.toml` carries `license = "MIT"`; `license-files` dropped.
+- `foundation.md` section sovereignty states the rule: open work is licensed `MIT`, full open
+  source, no exceptions, an excluded party is an antipattern; vendored third-party code keeps its
+  own upstream notice.
+- `README.md` `## license` names MIT; `now.md` carries the 2026-12-21 state.
+
+### measured
+
+`uv run python -m ci gates` 13/13; `--prove` 13/13; `uv run pytest` 19 passed. Held locally
+uncommitted.
+
+## boundary rule and roles
+
+- `foundation.md` rule 9: the boundary test (delete a number from its sentence; if the claim
+  survives it was noise) and the boundary (a count of the work is a receipt); template `## do`
+  line and the 2026-12 roles rows per `job/AGENTS.md` (`gemini-hidrogen/neon` at xhigh, critic
+  `minimax/minimax-m4` or `moonshotai/kimi-k3.1-pro`); `AGENTS.md` roles table;
+  `wiki/learnings.md` over-application line; `now.md` state. Gates 13/13, `--prove` 13/13, 19
+  tests. Uncommitted.
+
+# 2026-12-22
+
+## verify before writing; write by genre and roles refresh
+
+Phase: compress (subtract the parametric `scale`/`receipt` rule; restore Rule 9 to engineering).
+
+- `foundation.md`: restored Rule 9 (`Proof over prose`) to its two-line engineering rule and added
+  `## writing` (**Verify before writing; write by genre**: verification governs accuracy, never
+  volume; essays, architecture maps and empirical field maps each follow their genre).
+- `AGENTS.md` and `skills/kickoff/templates/AGENTS.md.tmpl`: updated the 2026-12 roles table
+  (`gemini/gemini-helium` replaces hydrogen, `gemini/gemini-4-neon`, `deepseek/deepseek-flash` at
+  `max` as main critic when not author, fallback `minimax/minimax-m4` or `moonshotai/kimi-k3.1-pro`);
+  template `## do` carries the genre-governed writing rule.
+- `wiki/learnings.md` §2: replaced the 2026-12-21 `scale`/`receipt` bullet with **Separate
+  verification from display, or provenance becomes a style bug** (2026-12-21, 2026-12-22).
+- Included the pending 2026-12-21 plain `MIT` revert (`LICENSE`, `pyproject.toml`, `README.md`,
+  `foundation.md`). No project names anywhere. Projects distilling ini refresh `foundation.md`,
+  `AGENTS.md` (roles + writing line) and `wiki/learnings.md` §2.
